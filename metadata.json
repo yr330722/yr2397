@@ -1,0 +1,5 @@
+{
+  "name": "Image to Sketch Converter",
+  "description": "Upload an image and convert it into a pencil sketch using Gemini AI.",
+  "requestFramePermissions": []
+}
